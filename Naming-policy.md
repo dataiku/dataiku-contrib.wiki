@@ -35,6 +35,10 @@ All these rules are either MUST or SHOULD rules for inclusion in default store.
 
 * A component's label MUST NOT contain "dataset", "plugin", "custom", "recipe", ...
 
+# Tags
+
+* Don't use "single usage" tags. For example, if your plugin is the plugin for the Fpoezy API, don't use tag Fpoezy, since it's very likely that no other plugin will use this. Use generic tags like "API", "Open Data", "Productivity", "Machine Learning"
+
 # Author
 
 This rule is only for plugins written by Dataiku.
