@@ -29,6 +29,7 @@ All these rules are either MUST or SHOULD rules for inclusion in default store.
 # Plugin labels 
 
 * A plugin label MUST NOT contain "plugin" or "custom"
+* A plugin label MUST be a valid english noun group or verbal group
 
 ## Component labels
 
