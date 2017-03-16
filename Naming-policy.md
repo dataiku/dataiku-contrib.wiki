@@ -34,6 +34,8 @@ All these rules are either MUST or SHOULD rules for inclusion in default store.
 ## Component labels
 
 * A component's label MUST NOT contain "dataset", "plugin", "custom", "recipe", ...
+* A component's label SHOULD be as short as possible (don't forget it will be displayed in menus) while still fully descriptive.
+* A component's label SHOULD be "clean" (capitalization, spacing, ...)
 
 # Tags
 
