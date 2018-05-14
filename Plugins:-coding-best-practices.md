@@ -1,4 +1,4 @@
-_This document is a draft: comment of edit as necessary._
+_This document is a draft: comment and edit as necessary._
 
 ### Generic advice
 - have a very clear **and documented** set of concepts with consistent naming. Keep the number of new concepts as small as possible.
