@@ -1,25 +1,18 @@
 _This document is a draft: comment of edit as necessary._
 
-### Before you start
-- document correctly the goal of your plugin, talk to PM and a developer
-- discuss the scope of a minimal first version
-- discuss general architecture with a developer
-- do not reimplement complex processing already done by DSS (for example SQL generation), if we don't have an API, talk to a developer (it does not mean we'll add if for you of course :) )
-- if you need additional functionality from DSS or a relatively independent library, consult R&D to discuss a proper API and the possibility to integrate to DSS
-- make sure there is no licensing issue
-
-
-### V1 Development
-- do not code advanced features. Stick with discussed objectives and only add functionalities when it is necessary, not because it is easy.
+### Generic advice
 - have a very clear **and documented** set of concepts with consistent naming. Keep the number of new concepts as small as possible.
 - add references
-- do NOT try to add too much magic to make things "simpler" for users. "auto" modes are improvements.
 - add TODO in the code everywhere something is not finished and should be for V1 (NOT for things that should be done in a future version)
-- add good comments: excellent comments warn about context information, explain why we have to take care of a specific case, etc. It does not repeat simple code (a=a+1 #increment a, def get_my_thing_with_a_crazy_complex_name_that_says_nothing: # gets the thing_with_a_crazy_complex_name_that_says_nothing)
+- add good comments: excellent comments warn about context information, explain why we have to take care of a specific case, etc. They do not repeat simple code (a=a+1 #increment a, def get_my_thing_with_a_crazy_complex_name_that_says_nothing: # gets the thing_with_a_crazy_complex_name_that_says_nothing)
 - docstrings can use the above concepts but otherwise should be self-contained
 - If someone asks something about the code (or you forgot a detail!), it means you need a comment.
 - add good logging: too much is better than not enough (but DO NOT log the data!), logging also should use proper wording and should explain well what's going on
 
+### V1 Development
+- do not code advanced features. Stick with discussed objectives and only add functionalities when it is necessary, not because it is easy.
+- do NOT try to add too much magic to make things "simpler" for users. "auto" modes are improvements.
+- add TODO in the code everywhere something is not finished and should be for V1 (NOT for things that should be done in a future version)
 
 ### Code structure
 - public plugins should have a high level of quality. Quality code takes time, don't try to cut corners
@@ -56,12 +49,3 @@ _This document is a draft: comment of edit as necessary._
 - never underestimate dates and timezone issues
 - you should mostly never generate code (Commands, SQL, etc) by concatenating yourself strings depending on user params (you'll run into injection or quoting issues)
 - don't use random numbers without seed
-
-### Before asking for a full review
-- finish ALL things that should be implemented, remove ALL dead code (logging is okay)
-- test reasonably your stuff. What if you have unexpected inputs (incorrect, too large, too small, empty dataset, int vs float, etc) You DON'T need to handle fully all cases but if possible it's better to fail with "Not implemented: parameter a should be positive" than with a cryptic message.
-- test with python 3
-- do not continue to commit without telling reviewers before, even if the review takes a long time (which it should not...)
-
-### Before and after technical review
-- have functional reviews from colleagues and users
