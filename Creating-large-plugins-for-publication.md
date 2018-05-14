@@ -15,7 +15,7 @@ This article is not a tutorial to create plugins, it goes through the process to
 ### Before asking for a full review
 - finish ALL things that should be implemented, remove ALL dead code (logging is okay)
 - test reasonably your stuff. What if you have unexpected inputs (incorrect, too large, too small, empty dataset, int vs float, etc) You DON'T need to handle fully all cases but if possible it's better to fail with "Not implemented: parameter a should be positive" than with a cryptic message.
-- test with python 3
+- test with python 3 if possible. It doesn't mean all plugins must work both with python 2 and 3, especially when you use a specific library available only with python 3 but try to make it work for both versions of python. 
 - do not continue to commit without telling reviewers before, even if the review takes a long time (which it should not...)
 
 ### Before and after technical review
