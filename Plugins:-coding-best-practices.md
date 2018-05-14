@@ -42,7 +42,7 @@ _This document is a draft: comment of edit as necessary._
 - be consistent!
 - try also to be consistent between the UI and the code naming
 - Classes in CamelCase ( my_object = MyClass() ), CONSTANTS in upper case, underscores for private methods (local to a file)
-- when using a verb, choose them well, in particular, to make clear if we modify the inputs, just get something, compute, etc (ex: add_where_condition_expr should be make_where_condition)
+- when using verbs, choose them well, in particular, to make clear if we modify the inputs, just get something, compute, etc
 
 ### Safety/reproducibility
 - you should typically not use my_dict['stuff'] but rather my_dict.get('stuff', my_default_value) (even if you do want an exception: use None as default and raise an exception with explanation)
