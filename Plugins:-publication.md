@@ -1,6 +1,6 @@
 Here is a list of things to check to make sure that your plugin is ready for publication:
 
-* You must follow the rules in the [[Naming policy]]
+* You must follow the rules in the [[Plugins: naming policy]]
 * All of your component's parameters should have proper labels (and if needed, description)
 * Your plugin (and components if different) should have a valid icon
 * Your plugin should have a valid URL, license, author, label, tags and description
