@@ -19,7 +19,10 @@ This article is not a tutorial to create plugins, it goes through the process to
 - do not continue to commit without telling reviewers before, even if the review takes a long time (which it should not...)
 
 ### Before and after technical review
+- create a project on a shared DSS instance that demonstrates all the functionalities of the plugin
 - have functional reviews from colleagues and users
+- plan an internal meeting to demo it (Demo Tuesday or else)
+
 
 ### Publication
 - go through the [publication checklist](https://github.com/dataiku/dataiku-contrib/wiki/Plugins:-publication)
